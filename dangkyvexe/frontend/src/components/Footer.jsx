@@ -1,0 +1,17 @@
+// Vị trí: frontend/src/components/Footer.jsx
+import React from 'react';
+
+const Footer = () => {
+    return (
+        <footer className="bg-gray-800 text-white mt-12 py-8">
+            <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <p>&copy; {new Date().getFullYear()} Công ty Cổ phần Xe khách Phương Trang (FUTA Bus Lines)</p>
+                <p className="text-sm text-gray-400 mt-1">
+                    Dự án demo phát triển bởi React & Node.js
+                </p>
+            </div>
+        </footer>
+    );
+};
+
+export default Footer;
